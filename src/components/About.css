@@ -1,0 +1,222 @@
+.about-section {
+  background: var(--bg-secondary);
+  border-top: 1px solid rgba(23, 67, 63, 0.08);
+  border-bottom: 1px solid rgba(23, 67, 63, 0.08);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 50px;
+  align-items: start;
+}
+
+/* Left Column */
+.about-narrative {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-subtitle {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  color: var(--text-primary);
+}
+
+.about-p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.about-p strong {
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+/* Fact Cards Grid */
+.fact-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin: 24px 0 32px 0;
+}
+
+.fact-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+  background: #ffffff;
+  border: 1px solid rgba(23, 67, 63, 0.1);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+}
+
+.fact-card:hover {
+  background: #ffffff;
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.fact-icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(23, 67, 63, 0.08);
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.fact-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  display: block;
+}
+
+.fact-value {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  font-weight: 700;
+  margin: 2px 0;
+}
+
+.fact-sub {
+  font-size: 0.76rem;
+  color: var(--text-secondary);
+  display: block;
+}
+
+/* Objective Checklist */
+.about-checklist {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid rgba(23, 67, 63, 0.1);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.check-icon {
+  color: var(--accent-color);
+  flex-shrink: 0;
+}
+
+/* Right Column: Pillars */
+.about-pillars {
+  display: flex;
+  flex-direction: column;
+}
+
+.pillars-heading {
+  font-size: 1.3rem;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.pillars-cards-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.pillar-card {
+  padding: 22px 24px;
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.pillar-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: var(--grad-primary);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.pillar-card:hover::before {
+  opacity: 1;
+}
+
+.pillar-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.pillar-icon-box {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: rgba(23, 67, 63, 0.08);
+  border: 1px solid rgba(23, 67, 63, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  transition: transform var(--transition-normal);
+}
+
+.pillar-card:hover .pillar-icon-box {
+  background: var(--primary-color);
+  color: #ffffff;
+  transform: scale(1.08) rotate(3deg);
+}
+
+.pillar-index {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: rgba(23, 67, 63, 0.2);
+}
+
+.pillar-title {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+  color: var(--text-primary);
+}
+
+.pillar-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fact-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
